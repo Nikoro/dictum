@@ -277,6 +277,7 @@
 		C2BB7201D3C6D8135B77B74D /* PermissionRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEC9F8388B46464E225790B6 /* PermissionRow.swift */; };
 		C36876671C1A7330A274AF6F /* KeyboardActivationLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99E9E9673393C469D39F4DAB /* KeyboardActivationLink.swift */; };
 		C4C04056002CC1B4C25AE421 /* KeyboardNoticeState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79F00AD30D7369B8424BF46F /* KeyboardNoticeState.swift */; };
+		C6A5176AFBF116EB64FC58E2 /* FloatingIndicatorViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 528CB6F518236B9171BCF92B /* FloatingIndicatorViewTests.swift */; };
 		C7D11A3332B2584C70E595BF /* AudioRecordingTap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8399EAF301920E5231016E16 /* AudioRecordingTap.swift */; };
 		C997DE2DE41C3B31E8DC5C42 /* KeyboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59829E84472CEDBD591CBF41 /* KeyboardViewController.swift */; };
 		C9BBA80A9500D44CA61D0BB5 /* SpeechTrimmer.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBC032C5EB7F1D910691A30E /* SpeechTrimmer.swift */; };
@@ -454,6 +455,7 @@
 		50753017B59A4D11B3FFD747 /* VivaDicta.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = VivaDicta.txt; sourceTree = "<group>"; };
 		5128CEAE09C3E6C8296DE5AD /* DictationHotkeyController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictationHotkeyController.swift; sourceTree = "<group>"; };
 		520EACB171486CC991DCA5B2 /* SystemPermission.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemPermission.swift; sourceTree = "<group>"; };
+		528CB6F518236B9171BCF92B /* FloatingIndicatorViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingIndicatorViewTests.swift; sourceTree = "<group>"; };
 		537B1ED0F186E28CD6DFB58C /* KeyboardAlternates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardAlternates.swift; sourceTree = "<group>"; };
 		57AB19CE7F5FC1DBB51E2FE6 /* DictumIOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictumIOSApp.swift; sourceTree = "<group>"; };
 		57C7FE431CC010B560FA78FA /* ContextGatherer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContextGatherer.swift; sourceTree = "<group>"; };
@@ -1048,6 +1050,7 @@
 		E007A00F0B54460467B09F07 /* FloatingIndicator */ = {
 			isa = PBXGroup;
 			children = (
+				528CB6F518236B9171BCF92B /* FloatingIndicatorViewTests.swift */,
 				8946387EC55EA46413222E97 /* TextInputAnchorResolverTests.swift */,
 			);
 			path = FloatingIndicator;
@@ -1537,6 +1540,7 @@
 				CD8CDE24C563BADD749DC71B /* DictationIdleTimerTests.swift in Sources */,
 				800DB46384466967A67544A1 /* EmojiCatalogTests.swift in Sources */,
 				7B6F8B4C0E9EF84892A94E32 /* EmojiPreferencesTests.swift in Sources */,
+				C6A5176AFBF116EB64FC58E2 /* FloatingIndicatorViewTests.swift in Sources */,
 				2FFDD16387EF6703D77AAC99 /* HALInputCaptureTests.swift in Sources */,
 				1B2A1A4FD5566B53EB87A5DC /* KeyboardActivationLinkTests.swift in Sources */,
 				1A5E051E4D8CE957FF32018C /* KeyboardAlternatesTests.swift in Sources */,

@@ -13,8 +13,15 @@ struct FloatingIndicatorView: View {
     @State private var dotCount: Int = 0
     @State private var dotTimer: Timer?
 
+    static func animatesLevels(in state: AppState) -> Bool {
+        state == .recording
+    }
+
     var body: some View {
-        TimelineView(.animation(minimumInterval: 0.016)) { context in
+        TimelineView(.animation(
+            minimumInterval: 0.016,
+            paused: !Self.animatesLevels(in: runtimeState.appState)
+        )) { context in
             HStack(spacing: 8) {
                 Image(nsImage: appIcon)
                     .resizable()
