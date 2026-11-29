@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.12.2] - 2026-11-30
+
+### Fixed
+
+- An idle Mac app no longer keeps using CPU after the floating indicator has been shown; its animation now runs only while recording.
+- On iOS, the keyboard's microphone standby comes back after an audio interruption such as a call, and the standby window can be set from 1 to 60 minutes or Never.
+
 ## [0.12.1] - 2026-11-24
 
 ### Fixed
@@ -282,7 +289,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Localized UI (Polish)
 - 100% on-device — no data leaves the device
 
-[Unreleased]: https://github.com/Nikoro/dictum/compare/v0.12.1...HEAD
+[Unreleased]: https://github.com/Nikoro/dictum/compare/v0.12.2...HEAD
+[0.12.2]: https://github.com/Nikoro/dictum/compare/v0.12.1...v0.12.2
 [0.12.1]: https://github.com/Nikoro/dictum/compare/v0.12.0...v0.12.1
 [0.12.0]: https://github.com/Nikoro/dictum/compare/v0.10.3...v0.12.0
 [0.10.3]: https://github.com/Nikoro/dictum/compare/v0.10.2...v0.10.3
